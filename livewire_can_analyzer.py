@@ -38,4 +38,3 @@ if __name__ == "__main__":
         print("Usage: python livewire_can_analyzer.py <path_to_can_log.txt>")
     else:
         analyze_can_log(sys.argv[1])
-Use code with caution.
